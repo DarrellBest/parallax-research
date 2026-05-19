@@ -1,0 +1,27 @@
+# GrokSearch test paragraphs.
+# Blocks are separated by blank lines. Lines starting with # are ignored.
+
+CRISPR-Cas9 was developed in part through the work of Jennifer Doudna and Emmanuelle
+Charpentier, who shared the 2020 Nobel Prize in Chemistry. The technology has since
+been applied to sickle-cell disease, with treatments like Casgevy receiving regulatory
+approval in 2023. What were the key technical advances that made this possible?
+
+The Voyager 1 spacecraft, launched in 1977, crossed the heliopause in 2012 and now
+travels through the interstellar medium. Its Golden Record carries greetings in dozens
+of languages and music chosen by a committee led by Carl Sagan. What is on the record
+and where exactly is the spacecraft today?
+
+The Byzantine general Belisarius reconquered much of the former Western Roman Empire
+under Justinian I in the 6th century, including North Africa from the Vandals and Italy
+from the Ostrogoths. His campaigns are often described in Procopius' Wars. How did the
+Plague of Justinian affect this reconquest?
+
+In December 1972, Apollo 17 made the final crewed lunar landing of the program.
+Geologist-astronaut Harrison Schmitt, working alongside Eugene Cernan, collected
+samples from the Taurus-Littrow valley, including the "orange soil" near Shorty crater
+that turned out to be volcanic glass beads from a fire-fountain eruption roughly 3.6
+billion years ago. The samples also yielded troctolite 76535, one of the oldest pristine
+highland rocks ever recovered, and supported the magma ocean hypothesis associated
+with the lunar formation theories of Wood and Walker. How did Apollo 17's geological
+findings reshape our understanding of lunar volcanism and the early thermal history
+of the Moon, and what role did Schmitt's training play in identifying the orange soil?
